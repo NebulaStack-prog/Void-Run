@@ -42,7 +42,7 @@ Navigate a maze, collect items and avoid ghosts. A score-based gate unlocks acce
 
 - Download the Windows executable from Releases: [more...](https://github.com/NebulaStack-prog/Void-Run/releases/tag/v1.0)
 
-- Or run with Python : [more...](Void_Run.py)
+- Or run with Python original source code: [more...](Void_Run.py)
 
 ## 📄 Documentation
 
